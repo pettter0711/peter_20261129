@@ -1,0 +1,10 @@
+{
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.codeActionsOnSave": {
+        "source.fixAll": "always"
+    },
+    "prettier.tabWidth": 4,
+    "liveServer.settings.root": "/portfolio", //更改設定後，要重新啟動liveServer
+}
