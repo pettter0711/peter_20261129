@@ -1,5 +1,10 @@
 # 專案練習
 
+## 老師講義
+
+https://island.niceinfos.com/
+進度金鑰: CHRJ-9RQ9-TQYN-AT7H
+
 ## 環境建置
 
 - 安裝 [GIT](https://git-scm.com/)
